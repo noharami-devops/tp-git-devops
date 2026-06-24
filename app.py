@@ -4,32 +4,23 @@ def saluer(nom):
 def additionner(a, b):
     return a + b
 
-if __name__ == "__main__":
-    print(saluer("DevOps"))
 def multiplier(a, b):
     return a * b
-<<<<<<< HEAD
-<<<<<<< HEAD
 
-=======
->>>>>>> feature/logging
+def diviser(a, b):
+    if b == 0:
+        raise ValueError("Division par zéro impossible")
+    return a / b
 
 import datetime
 
 def log(message):
     ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     print(f"[{ts}] {message}")
-<<<<<<< HEAD
-=======
-def diviser(a, b):
-    if b == 0:
-        raise ValueError("Division par zéro impossible")
-    return a / b
->>>>>>> feature/division
 
-def diviser(a, b):
-    if b == 0:
-        raise ValueError("Division par zéro impossible")
-    return a / b
-=======
->>>>>>> feature/logging
+if __name__ == "__main__":
+    print(saluer("DevOps"))
+
+def puissance(base, exp):
+    # TODO: gérer les exposants négatifs
+    return base ** exp
